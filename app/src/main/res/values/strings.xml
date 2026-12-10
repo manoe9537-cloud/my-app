@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">ES</string>
+    <string name="app_tagline">Your Chats. Your Mood. Your World.</string>
+    <string name="nav_chats">Chats</string>
+    <string name="nav_contacts">Contacts</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_stories">Stories</string>
+    <string name="nav_calls">Calls</string>
+    <string name="nav_profile">Profile</string>
+    <string name="secret_bloom_title">Secret Bloom</string>
+    <string name="secret_bloom_subtitle">Private encrypted sanctuary</string>
+    <string name="admin_panel_title">Admin Command</string>
+    <string name="e2ee_verified_badge">End-to-End Encrypted (ECDH P-256 + AES-256-GCM)</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+</resources>

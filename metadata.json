@@ -1,0 +1,6 @@
+{
+  "name": "ES",
+  "description": "Your Chats. Your Mood. Your World. Premium customizable real-time Android messenger with Secret Bloom, WebRTC calling, E2EE, and role-based admin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
